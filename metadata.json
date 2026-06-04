@@ -1,0 +1,10 @@
+{
+  "name": "GMAO CMMS",
+  "description": "Gestion de Maintenance Assistée par Ordinateur (GMAO) - Secure, web-based local CMMS for industrial maintenance, parts inventory, work orders, and analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
